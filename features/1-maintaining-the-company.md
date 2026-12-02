@@ -5,6 +5,7 @@
 **Status:** Draft  
 **Created:** 11/30/2026 
 **Input:** This feature is for mainaining the company information for the warehouse
+**Depends on:** [Feature # — maintaining items](#-maintaining-aaaaaaaaaa.md)  
 
 ---
 
@@ -69,7 +70,7 @@
 
 - **SC-001**: Every Gherkin scenario has at least one automated test before merge
 - **SC-002**: Only manager can access the page
-- **SC-002**: All the company information can be maintained
+- **SC-003**: All the company information can be maintained
 
 ---
 
@@ -86,10 +87,14 @@
 ### `company_information` table
 | Field | Type | Rules |
 |-------|------|-------|
-| `id` | INTEGER PK | Auto-increment |
+| `ID` | INTEGER PK | Auto-increment |
 | `name` | string | added manually |
 | `address` | string | added manually |
 | `phone_number` | int | added manually |
+
+### Associations
+
+- 
 
 ---
 
@@ -151,10 +156,10 @@
 
 ## Screen Requirements
 
-- maintaining the company screen has a adding button
-- maintaining the company screen has a edit button
-- maintaining the company screen has a deleting button
-- maintaining the company screen allows for all company info to be able to be maintained
+- The maintaining company screen has a add button
+- The maintaining company screen has a edit button
+- The maintaining company screen has a delete button
+- The maintaining company screen allows for all company info to be able to be maintained
 
 ---
 
@@ -168,10 +173,10 @@
 
 ## Out of Scope
 
-- Managing information not listed in the table
-- Managing warehouses
-- Managing locations
-- Managing items
-- Managing inventory
+- Maintaining information not listed in the table
+- Maintaining warehouses
+- Maintaining locations
+- Maintaining items
+- Maintaining inventory
 
 ---

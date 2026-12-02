@@ -1,10 +1,11 @@
-# Feature: maintaining the company //needs to be fixed from invoice system
+# Feature: maintaining warehouses
 
 **Feature ID:** 2
 **Branch pattern:** `feature/2-mainaining-warehouses`  
 **Status:** Draft  
 **Created:** 12/1/2026 
 **Input:** This feature is for mainaining warehouses owned by the warehouse company
+**Depends on:** [Feature # — maintaining items](#-maintaining-aaaaaaaaaa.md)  
 
 ---
 
@@ -61,7 +62,7 @@
 ## Edge Cases
 
 - Empty required field → keeps the previous data for that field and alerts user that it was blank 
-- Cross-user access → they aren't able to access the maintaining company page
+- Cross-user access → they aren't able to access the maintaining warehouse page
 - Duplicate / invalid input → prompt info to be re-written
 
 ---
@@ -70,7 +71,7 @@
 
 - **SC-001**: Every Gherkin scenario has at least one automated test before merge
 - **SC-002**: Only warehouse managers can access the page
-- **SC-002**: Every warehouses information can be maintained
+- **SC-003**: Every warehouses information can be maintained
 
 ---
 
@@ -84,60 +85,65 @@
 
 ## Data Model Requirements
 
-### `company_information` table
+### `warehouse_information` table
 | Field | Type | Rules |
 |-------|------|-------|
-| `id` | INTEGER PK | Auto-increment |
+| `ID` | INTEGER PK | Auto-increment |
 | `name` | string | added manually |
 | `address` | string | added manually |
 | `phone_number` | int | added manually |
 
+### Associations
+
+- 
+
 ---
-//---------------------------------------------- Edited up to this point ----------
+
 ## Acceptance Criteria
 
-### US-1.1: Adding company information
+### US-2.1: Adding warehouse information
 
-#### Scenario: Company manager tries to add information
-*   **Given** the company manager logs onto the data base
+#### Scenario: Warehouse manager tries to add information
+*   **Given** the warehouse manager logs onto the data base
 *   **When** they go to maintaince screen
-*   **Then** they can add infomation about the company
+*   **Then** they can add infomation about the warehouse
 
 #### Scenario: Employee tries to add information
 *   **Given** the employee logs onto the data base
 *   **When** they go to maintaince screen
-*   **Then** they can't access the mainaince screen for the company
+*   **Then** they can't access the mainaince screen for the warehouse
 
-### US-1.2: Editing company information
+### US-2.2: Editing warehouse information
 
-#### Scenario: Company manager tries to edit information
-*   **Given** the company manager logs onto the data base
+#### Scenario: Warehouse manager tries to edit information
+*   **Given** the warehouse manager logs onto the data base
 *   **When** they go to maintaince screen
-*   **Then** they can edit infomation about the company
+*   **Then** they can edit infomation about the warehouse
 
 #### Scenario: Employee tries to edit information
 *   **Given** the employee logs onto the data base
 *   **When** they go to maintaince screen
-*   **Then** they can't access the mainaince screen for the company
+*   **Then** they can't access the mainaince screen for the warehouse
 
-### US-1.3: Deleting company information
+### US-2.3: Deleting warehouse information
 
-#### Scenario: Company manager tries to archive information
-*   **Given** the company manager logs onto the data base
+#### Scenario: Warehouse manager tries to archive information
+*   **Given** the warehouse manager logs onto the data base
 *   **When** they go to maintaince screen
-*   **Then** they can archive infomation about the company
+*   **Then** they can archive infomation about the warehouse
 
 #### Scenario: Employee tries to archive information
 *   **Given** the employee logs onto the data base
 *   **When** they go to maintaince screen
-*   **Then** they can't access the mainaince screen for the company
+*   **Then** they can't access the mainaince screen for the warehouse
 
 ---
 
 ## Data Ownership
 
-- The companies information is maintained by the company manager
-- Company manager must keep all the information up to date
+- Warehouses are owned by the company
+- The warehouses information is maintained by each warehouse manager
+- warehouse manager must keep all the information up to date
 
 ---
 
@@ -146,16 +152,16 @@
 - The system MUST support information to be added
 - The system MUST support information to be edited
 - The system MUST support information to be deleted
-- The system MUST limit only the company manager to maintaining the companies information
+- The system MUST limit only the warehouse manager to maintaining the warehouse information
 
 ---
 
 ## Screen Requirements
 
-- maintaining the company screen has a adding button
-- maintaining the company screen has a edit button
-- maintaining the company screen has a deleting button
-- maintaining the company screen allows for all company info to be able to be maintained
+- The maintaining warehouse screen has a add button
+- The maintaining warehouse screen has a edit button
+- The maintaining warehouse screen has a delete button
+- The maintaining warehouse screen allows for all company info to be able to be maintained
 
 ---
 
@@ -163,16 +169,16 @@
 
 - All users stories are completed
 - All the information in the table can be maintained
-- Only the company manager can edit the information
+- Only the warehouse manager can edit the information
 
 ---
 
 ## Out of Scope
 
-- Managing information not listed in the table
-- Managing warehouses
-- Managing locations
-- Managing items
-- Managing inventory
+- Maintaining information not listed in the table
+- Maintaining the company
+- Maintaining locations
+- Maintaining items
+- Maintaining inventory
 
 ---
