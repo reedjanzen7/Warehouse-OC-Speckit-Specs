@@ -1,4 +1,4 @@
-# Feature: maintaining the company //needs to be fixed from invoice system
+# Feature: maintaining the company
 
 **Feature ID:** 1  
 **Branch pattern:** `feature/1-mainaining-the-company`  

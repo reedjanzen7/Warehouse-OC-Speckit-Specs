@@ -187,7 +187,7 @@
 - The prices list in the item maintaince screen has a add button
 - The prices list in the item maintaince screen has a edit button
 - The prices list in the item maintaince screen has a archive button
-- The prices list in the item maintaince screen allows for all UPCs to be maintained
+- The prices list in the item maintaince screen allows for all prices to be maintained
 
 ---
 
