@@ -5,11 +5,11 @@
 
 ### Features:
 - [Feature 1 — maintaining the company](features/1-maintaining-the-company.md)
-- [Feature 1 — maintaining warehouses](features/2-maintaining-warehouses.md)
-- [Feature 1 — maintaining locations](features/2-maintaining-locations.md)
-- [Feature 1 — maintaining items](features/2-maintaining-items.md)
-- [Feature 1 — maintaining inventory](features/2-maintaining-inventory.md)
-- [Feature 1 — maintaining customers](features/2-maintaining-customers.md)
-- [Feature 1 — maintaining suppliers](features/2-maintaining-suppliers.md)
-- [Feature 1 — maintaining employees](features/2-maintaining-employees.md)
+- [Feature 2 — maintaining warehouses](features/2-maintaining-warehouses.md)
+- [Feature 3 — maintaining locations](features/3-maintaining-locations.md)
+- [Feature 4 — maintaining items](features/4-maintaining-items.md)
+- [Feature 5 — maintaining inventory](features/5-maintaining-inventory.md)
+- [Feature 6 — maintaining customers](features/6-maintaining-customers.md)
+- [Feature 7 — maintaining suppliers](features/7-maintaining-suppliers.md)
+- [Feature 8 — maintaining employees](features/8-maintaining-employees.md)
 - List is unfinished
