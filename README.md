@@ -4,13 +4,12 @@
 ## This project includes:
 
 ### Features:
-- [Feature 1 — maintaining the company](1-maintaining-the-company.md)
-- [Feature 1 — maintaining warehouses](1-maintaining-warehouses.md)
-- maintaining locations
-- maintaining items
-- maintaining inventory
-- maintaining customers
-- maintaining 
-- maintaining 
-- maintaining 
-
+- [Feature 1 — maintaining the company](features/1-maintaining-the-company.md)
+- [Feature 1 — maintaining warehouses](features/2-maintaining-warehouses.md)
+- [Feature 1 — maintaining locations](features/2-maintaining-locations.md)
+- [Feature 1 — maintaining items](features/2-maintaining-items.md)
+- [Feature 1 — maintaining inventory](features/2-maintaining-inventory.md)
+- [Feature 1 — maintaining customers](features/2-maintaining-customers.md)
+- [Feature 1 — maintaining suppliers](features/2-maintaining-suppliers.md)
+- [Feature 1 — maintaining employees](features/2-maintaining-employees.md)
+- List is unfinished
