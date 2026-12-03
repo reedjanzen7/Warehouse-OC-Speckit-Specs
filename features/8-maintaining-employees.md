@@ -174,6 +174,7 @@
 - All users stories are completed
 - All the employees can be maintained
 - Only clerks or higher level employees can edit the information
+- All screen requirements work
 
 ---
 

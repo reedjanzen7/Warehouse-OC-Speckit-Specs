@@ -175,6 +175,7 @@
 - All users stories are completed
 - All the locations can be maintained
 - Only clerks or higher level employees can edit the information
+- All screen requirements work
 
 ---
 

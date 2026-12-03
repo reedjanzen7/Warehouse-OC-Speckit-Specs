@@ -12,4 +12,6 @@
 - [Feature 6 — maintaining customers](features/6-maintaining-customers.md)
 - [Feature 7 — maintaining suppliers](features/7-maintaining-suppliers.md)
 - [Feature 8 — maintaining employees](features/8-maintaining-employees.md)
+- [Feature 9 — maintaining routes](features/9-maintaining-routes.md)
+- [Feature 10 — maintaining routes](features/10-maintaining-customer-orders.md)
 - List is unfinished

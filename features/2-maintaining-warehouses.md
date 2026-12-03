@@ -170,6 +170,7 @@
 - All users stories are completed
 - All the information in the table can be maintained
 - Only the warehouse manager can edit the information
+- All screen requirements work
 
 ---
 

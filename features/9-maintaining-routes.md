@@ -54,7 +54,7 @@
 ## Assumptions
 
 - The company wants the routes in the system for quickly maintaining them
-- Routes are owned by the warehouse, not the company, because it is unlikely warehouese will share routes
+- Routes are owned by the warehouse, not the company, because it is unlikely warehouse will share routes
 
 ---
 
@@ -195,6 +195,7 @@
 - All users stories are completed
 - All the routes can be maintained
 - Only clerks or higher level employees can edit the information
+- All screen requirements work
 
 ---
 
