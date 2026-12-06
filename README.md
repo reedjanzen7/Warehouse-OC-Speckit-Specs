@@ -14,4 +14,5 @@
 - [Feature 8 — maintaining employees](features/8-maintaining-employees.md)
 - [Feature 9 — maintaining routes](features/9-maintaining-routes.md)
 - [Feature 10 — maintaining routes](features/10-maintaining-customer-orders.md)
-- List is unfinished
+- 10 - 13
+- 14 creating bill of lading

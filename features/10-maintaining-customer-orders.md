@@ -14,7 +14,7 @@
 ### US-10.1: Clerk authorizes customer order form
 **As a** clerk
 **I want to** be able to authorize a customer order form
-**So that** a customer order can be created from it
+**So that** a customer order can be generated from it
 
 **Priority:** P1  
 **Independent test:** Clerks need to be able to authorize customer order forms to create customer orders
