@@ -87,7 +87,6 @@
 ### `company_information` table
 | Field | Type | Rules |
 |-------|------|-------|
-| `ID` | INTEGER PK | Auto-increment |
 | `name` | string | added manually |
 | `address` | string | added manually |
 | `phone_number` | int | added manually |

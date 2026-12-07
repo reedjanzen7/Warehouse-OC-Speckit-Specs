@@ -11,13 +11,13 @@
 
 ## User Stories
 
-### US-2.1: Adding warehouse information
-**As a** warehouse manager  
-**I want to** be able to add warehouse information 
-**So that** customers and suppliers know the most up to date information about each warehouse
+### US-2.1: Adding warehouses
+**As a** Company Owner  
+**I want to** be able to add warehouses 
+**So that** So I can expand to new warehouses if I want to expand my company
 
 **Priority:** P1  
-**Independent test:** Customers and suppliers would like to have up to date information on each warehouse before they work with them. 
+**Independent test:** The warehouse company may want to expand, which this allow for them to expand if they want to in the furture.
 **Acceptance scenarios:** see US-2.1 under Acceptance Criteria
 
 ### US-2.2: Editing warehouse information
@@ -29,14 +29,14 @@
 **Independent test:** Customers and suppliers would like to have up to date information on each warehouse before they work with them. 
 **Acceptance scenarios:** see US-2.2 under Acceptance Criteria
 
-### US-2.3: Deleting warehouse information
-**As a** warehouse manager  
-**I want to** be able to delete old warehouse information 
-**So that** customers and suppliers know the most up to date information about each warehouse
+### US-2.3: Archiving warehouses
+**As a** Company Owner  
+**I want to** be able to archive warehouses 
+**So that** So I can remove old warehouses if I decrease the amount of warehouses my company owns
 
 **Priority:** P1  
-**Independent test:** Customers and suppliers would like to have up to date information on each warehouse before they work with them. 
-**Acceptance scenarios:** see US-2.3 under Acceptance Criteria
+**Independent test:** The warehouse company may need to decrease the amount of warehouses they own.
+**Acceptance scenarios:** see US-2.1 under Acceptance Criteria
 
 ---
 
@@ -47,7 +47,9 @@
 - **FR-001**: System MUST be able to maintain the warehouse information
 - **FR-002**: All uers MUST be able to view the public warehouse information
 - **FR-003**: All users MUST NOT be able to maintain the warehouse information
-- **FR-004**: warehouse manager MUST be able maintain the warehouse information
+- **FR-004**: warehouse manager MUST be able edit their warehouse information
+- **FR-005**: company owner MUST be able maintain the warehouses information
+
 
 ---
 
@@ -101,12 +103,12 @@
 
 ## Acceptance Criteria
 
-### US-2.1: Adding warehouse information
+### US-2.1: Adding warehouses
 
-#### Scenario: Warehouse manager tries to add information
-*   **Given** the warehouse manager logs onto the data base
+#### Scenario: Company Owner tries to add information
+*   **Given** the Company Owner logs onto the data base
 *   **When** they go to maintaince screen
-*   **Then** they can add infomation about the warehouse
+*   **Then** they can add warehouses
 
 #### Scenario: Employee tries to add information
 *   **Given** the employee logs onto the data base
