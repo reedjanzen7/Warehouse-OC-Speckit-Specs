@@ -13,6 +13,7 @@
 - [Feature 7 — maintaining suppliers](features/7-maintaining-suppliers.md)
 - [Feature 8 — maintaining employees](features/8-maintaining-employees.md)
 - [Feature 9 — maintaining routes](features/9-maintaining-routes.md)
-- [Feature 10 — maintaining routes](features/10-maintaining-customer-orders.md)
-- 10 - 13
-- 14 creating bill of lading
+- [Feature 10 — maintaining customer orders](features/10-maintaining-customer-orders.md)
+- [Feature 11 — maintaining customer order forms](features/11-maintaining-customer-order-forms.md)
+- [Feature 12 — maintaining supplier orders](features/12-maintaining-supplier-orders.md)
+- 13 creating bill of lading (not created)

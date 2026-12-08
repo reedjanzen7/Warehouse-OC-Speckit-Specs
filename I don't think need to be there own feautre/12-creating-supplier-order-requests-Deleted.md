@@ -1,7 +1,7 @@
 # Feature: maintaining supplier orders
 
 **Feature ID:** 12
-**Branch pattern:** `feature/12-creating-supplier orders`  
+**Branch pattern:** `feature/12-creating-supplier-order-requests`  
 **Status:** Draft  
 **Created:** 12/2/2026 
 **Input:** This feature is for creating supplier orders that the warehouse orders
@@ -11,50 +11,39 @@
 
 ## User Stories
 
-//### US-12.1: Clerk authorizes supplier order form
-//**As a** clerk
-//**I want to** be able to authorize a supplier order form
-//**So that** a supplier order can be generated from it
-
-**Priority:** P1  
-**Independent test:** Clerks need to be able to authorize supplier order forms to create supplier orders
-**Acceptance scenarios:** see US-12.1 under Acceptance Criteria
-
-### US-12.2: Clerk creating supplier orders
+### US-12.1: Clerk creating supplier orders
 **As a** clerk or higher level employee 
-**I want to** be able to be able to manually create a supplier order form
+**I want to** be able to be able to manually create a supplier order request
 **So that** we create a non-automated orders if the warehouse requires it
 
 **Priority:** P1  
-**Independent test:** There needs to be a way to create orders for more supply manaully incase the warehouse requires it
-**Acceptance scenarios:** see US-12.2 under Acceptance Criteria
+**Independent test:** There needs to be a way to create order requests for more supply manaully incase the warehouse requires it
+**Acceptance scenarios:** see US-12.1 under Acceptance Criteria
 
-### US-12.3: Automatic Restock
+### US-12.2: Automatic Restock
 
 **As a** item 
-**I want to** automatically notify the supplier for more of an item if inventory amount + quantity on order is less than the items set minium
+**I want to** automatically create a suppliy order request for more of an item if inventory amount + quantity on order is less than the items set minium
 **So that** the warehouse won't run out of inventory
 
 **Priority:** P1  
-**Independent test:** <how to verify this story alone, in one sentence>  
-**Acceptance scenarios:** see US-7.1 under Acceptance Criteria
+**Independent test:** Items need to automatically restock to keep items stock in check
+**Acceptance scenarios:** see US-12.2 under Acceptance Criteria
 
---- // needs work from here
+---
 
 ## Requirements
 
 ### Functional Requirements
 
-- **FR-001**: System MUST be able to maintain the supplier orders
-- **FR-002**: All users MUST NOT be able to maintain all supplier order information
-- **FR-003**: Clerks or higher level employees MUST be able to maintain  all supplier order information
-- **FR-004**: All employees MUST be able to maintain qty picked, shipped, and delivered
+- **FR-001**: System MUST be able to create supply order requests automatically if inventory amount + quantity on order is less than the items set minium
+- **FR-002**: Clerks or higher level employees MUST be able to create supply order requests automatically
 
 ---
 
 ## Assumptions
 
-- The company wants the supplier orders in the system for quickly maintaining them
+- The company wants the supplier order requests in the system for quickly maintaining them
 - supplier orders are owned by the warehouse, not the company, because the warehouses won't share supplier orders
 - All employees should be able to maintain qty picked, shipped, and delivered so the quantity can stay up to day
 
@@ -118,7 +107,7 @@
 
 ## Acceptance Criteria
 
-### US-12.1: Clerk authorizes supplier order form
+### US-12.1: Clerk creating supplier orders
 
 #### Scenario: Clerk authorizes supplier order form 
 *   **Given** clerk authorizes supplier order form 
@@ -130,7 +119,7 @@
 *   **When** it isn't authorized
 *   **Then** it won't automatically creates a supplier order from supplier order form
 
-### US-12.2: Clerk editing supplier orders
+### US-12.2: Automatic Restock
 
 #### Scenario: Clerk or higher level employee tries to edit a supplier order
 *   **Given** the clerk or higher level employee logs onto the data base
@@ -141,30 +130,6 @@
 *   **Given** the employee logs onto the data base
 *   **When** they go to the supplier order maintaince screen
 *   **Then** they can't edit all of the supplier orders
-
-### US-12.3: All employees editing supplier orders quantitys
-
-### Scenario: Employee tries to edit a supplier order qty picked, shipped, and delivered
-*   **Given** Employee logs onto the data base
-*   **When** they go to their screen
-*   **Then** they can edit qty picked, shipped, and delivered
-
-#### Scenario: Employee tries to edit all of a supplier order
-*   **Given** the employee logs onto the data base
-*   **When** they go to the supplier order maintaince screen
-*   **Then** they can't edit all of the supplier orders
-
-### US-12.4: Archiving supplier orders
-
-#### Scenario: Clerk or higher level employee tries to archive a supplier order
-*   **Given** the clerk or higher level employee logs onto the data base
-*   **When** they go to the supplier order maintaince screen
-*   **Then** they can archive supplier orders
-
-#### Scenario: Employee tries to archive a supplier order
-*   **Given** the employee logs onto the data base
-*   **When** they go to the supplier order maintaince screen
-*   **Then** they can't archive supplier orders
 
 ---
 
