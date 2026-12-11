@@ -14,9 +14,7 @@
 - [Feature 8 — maintaining employees](features/8-maintaining-employees.md)
 - [Feature 9 — maintaining routes](features/9-maintaining-routes.md)
 - [Feature 10 — maintaining customer orders](features/10-maintaining-customer-orders.md)
-- [Feature 11 — maintaining customer order forms](features/11-maintaining-customer-order-forms.md)
-- [Feature 12 — maintaining supplier orders](features/12-maintaining-supplier-orders.md)
-- 13 creating bill of lading (not created)
+- [Feature 11 — maintaining supplier orders](features/11-maintaining-supplier-orders.md)
 
 ### UIs:
 
@@ -25,9 +23,30 @@
 - maintain-locations
 - maintain-the-company
 - maintain-warehouses
--
+- maintain-customers
+- maintain-customer-orders
+- maintain-employees
+- maintain-routes
+- maintain-supplier-orders
+- maintain-suppliers
+
 #### Customer ordering
+- customer-login
+- customer-order-creation
 
 #### Truck drivers
+- follow-route
+- loading
 
 #### Warehouse floor employees
+- adjusting
+- counting
+- picking
+- putting-away
+- receiving
+- shipping
+
+### C4 diagram set:
+- C4-Conteiner-Diagram
+- C4-Context-Diagram
+- C4-Deployment-Diagram
