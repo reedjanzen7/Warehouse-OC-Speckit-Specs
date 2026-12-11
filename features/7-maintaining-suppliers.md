@@ -95,9 +95,20 @@
 | `warehouses` | list of companies warehouse | added manually |
 
 
+### `supplier_items` table
+| Field | Type | Rules |
+|-------|------|-------|
+| `ID` | INTEGER PK | Auto-increment |
+| `supplierID` | int | automatically added |
+| `itemID` | int | automatically added |
+| `cost` | price | added by supplier |
+| `case_cost` | price | added by supplier |
+
+
 ### Associations
 
 - 2 maintaining warehouses
+- 12 maintaining supplier orders
 
 ---
 

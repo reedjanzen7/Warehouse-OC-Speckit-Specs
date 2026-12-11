@@ -21,7 +21,11 @@
 ### UIs:
 
 #### Clerk maintaince
-
+- maintain-items
+- maintain-locations
+- maintain-the-company
+- maintain-warehouses
+-
 #### Customer ordering
 
 #### Truck drivers

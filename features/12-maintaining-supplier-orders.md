@@ -1,7 +1,7 @@
 # Feature: maintaining supplier orders
 
 **Feature ID:** 12
-**Branch pattern:** `feature/12-mainaining-supplier orders`  
+**Branch pattern:** `feature/12-mainaining-supplier-orders`  
 **Status:** Draft  
 **Created:** 12/3/2026 
 **Input:** This feature is for mainaining supplier orders that the warehouse orders
@@ -79,7 +79,7 @@
 - **FR-003**: System MUST be able to maintain the supplier orders
 - **FR-004**: All users MUST NOT be able to maintain all supplier order information
 - **FR-005**: Clerks or higher level employees MUST be able to maintain  all supplier order information
-- **FR-005**: Clerks or higher level employees MUST be able to authorize a supplier order and send it to them, changing the status to ordered
+- **FR-006**: Clerks or higher level employees MUST be able to authorize a supplier order and send it to them, changing the status to ordered
 
 ---
 
@@ -137,16 +137,6 @@
 | `itemID` | int | automatically added |
 | `supplierItemID` | int | automatically added |
 | `qty_cases_ordered` | int | manaully added |
-
-### `supplier_items` table
-| Field | Type | Rules |
-|-------|------|-------|
-| `ID` | INTEGER PK | Auto-increment |
-| `supplierID` | int | automatically added |
-| `itemID` | int | automatically added |
-| `cost` | price | added by supplier |
-| `case_cost` | price | added by supplier |
-
 
 ### Associations
 
