@@ -50,3 +50,20 @@
 - C4-Conteiner-Diagram
 - C4-Context-Diagram
 - C4-Deployment-Diagram
+
+### Related documents
+- [Bill Of Lading](related-documents/Bill_Of_Lading.docx)
+- [Customer Order](related-documents/Customer_Order.docx)
+- [Inventory](related-documents/Inventory.xlsx)
+- [Supplier Order](related-documents/Supplier_Order.docx)
+
+### Documents
+
+#### ADRs
+- [ADR-0001](documents/adr/ADR-0001-not-using-customer-and-order-forms.md)
+- [ADR-0002](documents/adr/ADR-0002-not-using-custom-map.md)
+- [ADR-0003](documents/adr/ADR-0003-features-being-under-warehouses.md)
+
+#### NFRs
+- [NFR-0001](documents/nfr/NFR-0001-must-handle-many-different-users.md)
+- [NFR-0002](documents/nfr/NFR-0002-security.md)
